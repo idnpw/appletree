@@ -144,7 +144,8 @@
 
 ## 5. 폴더 구조
 ```
-/home/user/
+/home/user/appletree/
+├── README.md
 ├── GUIDELINES.md
 ├── research/   (00_SUMMARY.md, R1~R12)
 ├── design/
